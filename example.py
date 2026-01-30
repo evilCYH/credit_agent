@@ -9,7 +9,7 @@ except Exception:
     OpenAI = None
 
 # ====== 配置区域：请在这里填写 ======
-API_KEY = "sk-f50d2ff6-11b1-4de5-b4f6-8ebf1234064b"  # 例如: sk-xxxx
+API_KEY = ""  # 例如: sk-xxxx
 BASE_URL = "https://2c2ch1u11-share-api.hf.space/v1"  # DeepSeek: https://api.deepseek.com, GLM: https://open.bigmodel.cn/api/paas/v4
 MODEL = "deepseek-chat"
 TIMEOUT = 30

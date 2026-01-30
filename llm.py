@@ -96,7 +96,7 @@ y_oot = oot_df['label'].astype(int)
 # ---------------------------------------------------------
 # 2. AI 代理配置
 # ---------------------------------------------------------
-API_KEY = "sk-95af06c7-1905-4bfa-8153-e835371a6622"
+API_KEY = ""
 BASE_URL = "https://2c2ch1u11-share-api.hf.space/v1"
 MODEL = "deepseek-chat"
 TIMEOUT = 30
